@@ -1,0 +1,8 @@
+Video URL:
+https://sharmajibop.github.io/player/?list=https://raw.githubusercontent.com/sharmajibop/a4b8f23288d1607b/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://sharmajibop.github.io/player/?list=https://raw.githubusercontent.com/sharmajibop/a4b8f23288d1607b/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/Xrr5D5SZ/Toonworld4all-Pokemon-S14-E16-Rematch-at-the-Nacrene-Gym-720p-HD-JIO-WEB-DL-Multi-Audio-thumbnail.jpg
